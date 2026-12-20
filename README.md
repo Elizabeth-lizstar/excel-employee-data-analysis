@@ -43,3 +43,4 @@ Data cleaning, text manipulation, conditional aggregation, spreadsheet formattin
 
 ## Tools
 Microsoft Excel
+![Preview](datapic.png)
